@@ -100,7 +100,9 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   function animateCounter(el) {
-    var target = parseInt(el.getAttribute('data-counter'), 10);
+    var value = el.getAttribute('data-counter');
+    var target = Number(value);
+    var decimals = (value.split('.')[1] || '').length;
     var duration = 1600;
     var start = 0;
     var startTime = null;
@@ -114,7 +116,7 @@ document.addEventListener('DOMContentLoaded', function () {
       if (!startTime) startTime = timestamp;
       var progress = Math.min((timestamp - startTime) / duration, 1);
       var easedProgress = easeOutCubic(progress);
-      var current = Math.floor(easedProgress * target);
+      var current = (easedProgress * target).toFixed(decimals);
       el.textContent = current;
 
       if (progress < 1) {
