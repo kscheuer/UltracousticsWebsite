@@ -14,6 +14,21 @@
   "firmware": {
     "main": [
       {
+        "version": "11788ae",
+        "from": [
+          "2e6694d",
+          "ce05a45",
+          "d683f3b"
+        ],
+        "images": {
+          "system": {
+            "url": "https://github.com/kscheuer/UltracousticsWebsite/releases/download/firmware-main-11788ae/ultracoustics-main-11788ae-system.ucfw",
+            "sha256": "f71e07103bf6fff3f2b1097f070b681a9ba13d1316b47a8f4f3c5d420fb9b07b"
+          }
+        },
+        "signature": "mkNMCkqWqBHQgpm4uS5fGQWtJgxw0+I+IyqWvS+856rWpsLTw65DkLnBD0EZt3ngSQNge7K1q+9RE4oMnV/FAw=="
+      },
+      {
         "version": "d683f3b",
         "from": [
           "2e6694d",
