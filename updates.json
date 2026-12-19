@@ -14,6 +14,22 @@
   "firmware": {
     "main": [
       {
+        "version": "8944aa5",
+        "from": [
+          "2e6694d",
+          "ce05a45",
+          "d683f3b",
+          "11788ae"
+        ],
+        "images": {
+          "system": {
+            "url": "https://github.com/kscheuer/UltracousticsWebsite/releases/download/firmware-main-8944aa5/ultracoustics-main-8944aa5-system.ucfw",
+            "sha256": "2267642373a7cff59498edf6d42110b7be89c321cd72d2cc0368ad121a995d0c"
+          }
+        },
+        "signature": "nvUJ+sZdfr0tYtboJpeWfV4vLeMFU9N6IoIcQoDzpcLvNdBvKhI0MQhWeuDgzGh9lifhZGyGtBZxvb1mQ4OuDw=="
+      },
+      {
         "version": "11788ae",
         "from": [
           "2e6694d",
@@ -68,6 +84,21 @@
     ],
     "1550": [
       {
+        "version": "8a29899",
+        "from": [
+          "e555a60",
+          "5896b9b",
+          "d3ce229"
+        ],
+        "images": {
+          "default": {
+            "url": "https://github.com/kscheuer/UltracousticsWebsite/releases/download/firmware-1550-8a29899/ultracoustics-1550-8a29899-default.ucfw",
+            "sha256": "2ccfe94987352c067556d4bcd752ee331ef08457b66f51a768e47c23fbe42c11"
+          }
+        },
+        "signature": "9LFE/8YjuyiT3zcgsaaWOgrzXpala7PrT/pQrBjiisQNxYueEKGbmJ8n8W24B+LZSefWdLgllox34TZQ/0VQDQ=="
+      },
+      {
         "version": "d3ce229",
         "from": [
           "e555a60",
@@ -102,6 +133,32 @@
       }
     ],
     "638": [
+      {
+        "version": "c9465c5",
+        "from": [
+          "42ce514",
+          "668573f",
+          "b1b366b"
+        ],
+        "images": {
+          "638-profile-1": {
+            "url": "https://github.com/kscheuer/UltracousticsWebsite/releases/download/firmware-638-c9465c5/ultracoustics-638-c9465c5-638-profile-1.ucfw",
+            "sha256": "eb94c06367bc5832fb279bbf45a2e83a3cfb0a7cdcdcebca38d14ba58752e958",
+            "dac_cap": 52400
+          },
+          "638-profile-2": {
+            "url": "https://github.com/kscheuer/UltracousticsWebsite/releases/download/firmware-638-c9465c5/ultracoustics-638-c9465c5-638-profile-2.ucfw",
+            "sha256": "47dd5b11df564242dc623c5ff335701dbae137d8ab74cfcb3601339230cec36b",
+            "dac_cap": 52400
+          },
+          "638-profile-3": {
+            "url": "https://github.com/kscheuer/UltracousticsWebsite/releases/download/firmware-638-c9465c5/ultracoustics-638-c9465c5-638-profile-3.ucfw",
+            "sha256": "35c1beed75be22bc4bb6ac857a1686626e8049a6377717d67042650a51953bd0",
+            "dac_cap": 40000
+          }
+        },
+        "signature": "rrhNt82M5cUCu6bfyCM83Dt/gbxLnUBkdaZ2QTTzGttg8g//vwRYXq7YDCBILlIutfJ/6rfYr22P6yAjsk/FBw=="
+      },
       {
         "version": "b1b366b",
         "from": [
