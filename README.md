@@ -16,6 +16,7 @@ A fully static website (HTML / CSS / vanilla JS) with no frameworks, build tools
 |---|---|
 | **Domain registrar** | GoDaddy (`ultracoustics.ca`) |
 | **DNS, CDN & hosting** | Cloudflare Pages |
+| **Box check-ins and Self-check reports** | `functions/api/`, Pages Functions writing to a Cloudflare D1 database (binding `BOXES`) |
 
 The repository is connected to Cloudflare Pages, which builds and deploys automatically on push to `main`. Since the site is purely static, no build step is required — Cloudflare serves the files directly.
 
